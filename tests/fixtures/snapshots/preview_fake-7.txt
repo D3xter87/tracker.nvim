@@ -1,0 +1,10 @@
+Status    Done
+Type       Sub-task
+Priority    -
+Assignee  Unassigned
+Reporter  -
+Points    -
+Parent    FAKE-1 First issue
+Updated   2026-10-16 09:00
+──────────────────────────────────────────────
+No description

@@ -1,0 +1,23 @@
+# FAKE-7  Write the tests
+
+Status       Done
+Type          Sub-task
+Priority       -
+Assignee     Unassigned
+Reporter     -
+Labels       -
+Story points -
+Parent       FAKE-1  First issue
+Updated      2026-10-16 09:00
+Created      
+URL          https://fake/browse/FAKE-7
+
+## Description
+
+_No description_
+
+## Attachments (0)
+
+## Links (0)
+
+## Comments (0)

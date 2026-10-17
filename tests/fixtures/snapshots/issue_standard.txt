@@ -1,0 +1,48 @@
+# FAKE-1  First issue
+
+Status       To Do
+Type          Task
+Priority      High
+Assignee     Jan Kowalski
+Reporter     Anna Nowak
+Labels       backend, urgent
+Story points 5
+Epic         FAKE-E  Stability
+Updated      2026-10-16 09:00
+Created      2026-10-01 08:30
+URL          https://fake/browse/FAKE-1
+
+## Description
+
+Hello **world**
+
+[attachment: shot.png](adf:1)
+
+(shown simplified: a table)
+
+## Attachments (2)
+- shot.png  2 KB · ? · 
+- notes.pdf  3.0 MB · Anna Nowak · 2026-10-02
+
+## Sub-tasks (2)
+-  FAKE-7 [Done] Write the tests
+-  FAKE-8 [To Do] Update the docs
+
+## Links (3)
+blocks
+-  FAKE-2 [To Do] Second issue
+-  FAKE-10 [To Do] Another one
+is blocked by
+-  FAKE-9 [Done] Elsewhere
+
+## Comments (2)
+
+### Anna Nowak · 2026-10-16 11:00 (edited)
+
+second
+
+comment
+
+### Jan Kowalski · 2026-10-16 10:00
+
+first comment
