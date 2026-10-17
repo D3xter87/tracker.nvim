@@ -1,0 +1,25 @@
+# FAKE-2  Second issue
+
+Status       In Progress
+Type          Bug
+Priority       -
+Assignee     Unassigned
+Reporter     -
+Labels       -
+Story points -
+Epic         -
+Updated      2026-10-16 09:00
+Created      
+URL          https://fake/browse/FAKE-2
+
+## Description
+
+_No description_
+
+## Attachments (0)
+
+## Sub-tasks (0)
+
+## Links (0)
+
+## Comments (0)

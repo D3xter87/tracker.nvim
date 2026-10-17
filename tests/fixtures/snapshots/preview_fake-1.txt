@@ -1,0 +1,15 @@
+Status    To Do
+Type       Task
+Priority   High
+Assignee  Jan Kowalski
+Reporter  Anna Nowak
+Points    5
+Parent    FAKE-E Stability
+Labels    backend, urgent
+Sub-tasks 1/2 done
+Files     2
+Updated   2026-10-16 09:00
+──────────────────────────────────────────────
+Hello **world**
+
+[attachment: shot.png](adf:1)
